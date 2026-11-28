@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="light dark"><meta name="theme-color" content="#fff6f4">
+<script>try{document.documentElement.dataset.theme=JSON.parse(localStorage.getItem('as_theme')||'null')||(matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light')}catch(e){}</script>
+<title>Aesthetic.Shop · handmade flowers, frames & tiny treasures</title>
+<meta name="description" content="Handmade pipe-cleaner flowers, satin roses, wooden frames and a pond mirror. Made by hand, delivered across Delhi.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DynaPuff:wght@500;700&family=Gaegu:wght@400;700&family=Quicksand:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><filter id="rough" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency=".04" numOctaves="2" seed="4"/><feDisplacementMap in="SourceGraphic" scale="2.4"/></filter><symbol id="bk" viewBox="0 0 32 28"><path d="M7 11C7 1 25 1 25 11"/><rect x="3" y="11" width="26" height="4" rx="2"/><path d="M5 15h22l-2.5 9.5a2 2 0 0 1-2 1.5H9.5a2 2 0 0 1-2-1.5z"/><path d="M10 16v9M16 16v10M22 16v9M6.5 20.5h19" stroke-width="1.4"/></symbol></defs></svg>
+<header><div class="wrap">
+  <a class="logo" href="#top">Aesthetic<span>.</span>Shop ✿</a>
+  <nav><a href="#shelf">The shelf</a><a href="#how">How it works</a><a href="#track">Track order</a>
+  <button id="theme" aria-label="Switch to dark theme" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="moon" d="M20 14.5A8.5 8.5 0 1 1 9.5 4a7 7 0 0 0 10.5 10.5z"/><g class="sun"><circle cx="12" cy="12" r="4"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9L7 7M17 17l2.1 2.1M4.9 19.1L7 17M17 7l2.1-2.1"/></g></svg></button>
+  <button id="bagbtn" aria-label="Open basket" data-n="0"><svg class="bkn" viewBox="0 0 40 38" aria-hidden="true"><path class="hd" d="M8 18C8 3 32 3 32 18"/><g class="fl a"><circle cx="14" cy="14" r="4.6" fill="#ef7ba1"/><circle cx="14" cy="14" r="1.4" fill="#fff6f4" stroke="none"/></g><g class="fl b"><circle cx="20.5" cy="11" r="4.6" fill="#b9a3ec"/><circle cx="20.5" cy="11" r="1.4" fill="#fff6f4" stroke="none"/></g><g class="fl c"><circle cx="27" cy="14" r="4.6" fill="#f2c230"/><circle cx="27" cy="14" r="1.4" fill="#fff6f4" stroke="none"/></g><rect class="bd" x="3.5" y="17" width="33" height="5" rx="2.5"/><path class="bd" d="M6 22h28l-3 11.5a3 3 0 0 1-3 2.3H12a3 3 0 0 1-3-2.3z"/><path d="M13 23v12M20 23v13M27 23v12M7.5 28h25" stroke-width="1.3"/></svg><span class="bl">Basket</span><span class="cta" hidden>Check out ♡</span><b id="count">0</b></button></nav>
+</div></header>
+
+<main id="top">
+<section class="hero"><div class="wrap">
+  <div>
+    <p class="hand">handmade slowly, with glue-y fingers ✿</p>
+    <h1>Tiny handmade things for very soft hearts.</h1>
+    <p class="lead">Fuzzy pipe-cleaner blooms, satin roses, wooden frames and a little pond you can hang on your wall. Each piece is made by hand in India, one at a time, so every one is a tiny bit different.</p>
+    <div class="acts"><a class="btn" href="#shelf">Peek at the shelf</a><a class="btn soft" href="#how">How ordering works</a></div>
+  </div>
+  <i class="dd" data-d="spark" style="right:6%;top:-46px;width:50px;--fl:#ffefae"></i><i class="dd" data-d="heart" style="left:52%;top:-42px;width:42px;--fl:#ffd3df"></i><i class="dd sway" data-d="flower" style="left:44%;bottom:-38px;width:56px;--fl:#e0d5f7"></i>
+  <div class="stack" aria-hidden="true"><div class="s1">your next<br>favourite thing<br>lives here ♡</div><div class="s2">a pond,<br>for the wall</div><div class="s3">memories</div></div>
+</div></section>
+
+<section class="sec" id="shelf"><div class="wrap">
+  <i class="dd vine" data-d="vine" style="--fl:#cfe3c9"></i>
+  <h2>The little shelf</h2>
+  <p class="hand">7 treasures, all made by hand. Once they’re gone, they’re gone!</p>
+  <div class="chips" id="chips">
+    <button data-f="all" aria-pressed="true">Everything</button><button data-f="flowers" aria-pressed="false">Flowers</button><button data-f="frames" aria-pressed="false">Photo frames</button><button data-f="decor" aria-pressed="false">Mirror</button><button data-f="diy" aria-pressed="false">DIY</button>
+  </div>
+  <div id="grid"></div>
+</div></section>
+
+<section class="sec how" id="how"><div class="wrap">
+  <h2>Ordering is easy, promise</h2>
+  <p class="hand">no accounts, no passwords, no fuss</p>
+  <ol>
+    <li><b>1</b><h3>Fill your basket</h3><p>Pick what makes you go “aww”, then tell us where to send it.</p></li>
+    <li><b>2</b><h3>Pay with UPI</h3><p>One tap opens GPay, PhonePe or Paytm with the amount already filled in.</p></li>
+    <li><b>3</b><h3>Send us the receipt</h3><p>A ready-written WhatsApp message carries your order and your order ID. We confirm, pack and ship.</p></li>
+  </ol>
+</div></section>
+
+<section class="sec" id="track"><div class="wrap">
+  <div class="thead"><div><h2>Where’s my parcel?</h2>
+  <p>Pop in the order ID from your basket receipt (it looks like AS-K3F9Z).</p></div><i class="dd" data-d="parcel" style="--fl:#ffefae"></i></div>
+  <div class="trk"><input id="tid" placeholder="AS-XXXXX" aria-label="Order ID" autocomplete="off"><button class="btn" id="tbtn">Find my order</button></div>
+  <div id="tr" aria-live="polite"></div>
+</div></section>
+</main>
+
+<footer><div class="mega" id="mega" aria-label="Aesthetic.Shop"></div><span class="hand">made with glue, glitter & lots of giggles</span><small>© Aesthetic.Shop · Delivering across Delhi · Flat <span class="rs">₹</span>150, free above <span class="rs">₹</span>999</small></footer>
+
+<div id="veil"></div>
+<aside id="dr" role="dialog" aria-modal="true" aria-labelledby="dt">
+  <div class="dh"><h2 id="dt">Your basket</h2><button id="x" aria-label="Close basket">✕</button></div>
+  <div class="db">
+    <div id="cartview">
+      <ul id="lines"></ul>
+      <div class="sum" id="sum"></div>
+      <form class="f" id="co" autocomplete="on">
+        <label for="nm">Your name</label><input id="nm" required autocomplete="name">
+        <label for="ph">WhatsApp number</label><input id="ph" required type="tel" inputmode="numeric" pattern="[0-9+ ]{10,14}" autocomplete="tel" placeholder="10-digit mobile">
+        <label for="ad">Full address (Delhi)</label><textarea id="ad" required autocomplete="street-address"></textarea>
+        <label for="pn">Pincode</label><input id="pn" required inputmode="numeric" maxlength="6" pattern="110[0-9]{3}" title="Delhi pincodes look like 110045" autocomplete="postal-code">
+        <small class="hand">We deliver within Delhi only, for now ♡</small>
+        <button class="btn" type="submit">Place my order ♡</button>
+      </form>
+    </div>
+    <div class="pay" id="pay" hidden></div>
+  </div>
+</aside>
+<div id="toast" role="status"></div>
+
+<script src="app.js" defer></script>
+</body>
+</html>

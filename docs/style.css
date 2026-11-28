@@ -178,3 +178,24 @@ html{scroll-padding-top:84px}
 .db{padding-bottom:calc(30px + env(safe-area-inset-bottom,0px))}
 footer{padding-top:60px}.thead .dd{width:88px}}
 @media(max-width:480px){.logo{font-size:1.15rem}.bl,#bagbtn.has #count{display:none}}
+
+.art img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border-radius:inherit}
+.art.hasimg .ph{display:none}
+.price{display:flex;align-items:baseline;gap:.45rem;flex-wrap:wrap}
+.mrp{font:500 .9rem var(--b);color:var(--soft);text-decoration:line-through}
+.off{font:700 .75rem var(--b);font-style:normal;background:var(--butter);color:var(--ink);border-radius:999px;padding:0 .5rem}
+.meta{flex-wrap:wrap}
+.pt.ol{fill:#ff8a1f}.pt.ol2{fill:#ffb766}.pt.an{fill:#7a3512}
+.mr{stroke:#c4560f;stroke-width:1.6}.st{stroke:#b9500f;stroke-width:1.6}
+.L .dd[data-d=lily]{width:.62em;margin-left:-.31em}
+.dd[data-d=lily]{--gl:#ff9a3c}.dd[data-d=tulip]{--gl:#ff6fae}.dd[data-d=flower]{--gl:#b79cff}.dd[data-d=sun]{--gl:#ffd84d}
+.dd[data-d=spark]{--gl:#ffe27a}.dd[data-d=heart]{--gl:#ff7eb6}.dd[data-d=vine]{--gl:#8fe39a}.dd[data-d=parcel]{--gl:#ffd84d}
+[data-theme=dark] .dd{color:var(--gl,var(--pencil));filter:url(#rough) drop-shadow(0 0 2px var(--gl,transparent)) drop-shadow(0 0 9px var(--gl,transparent))}
+[data-theme=dark] .dd .pt{fill-opacity:1}
+[data-theme=dark] .L{filter:drop-shadow(0 0 .09em var(--c)) drop-shadow(0 0 .22em var(--c))}
+#flies{position:fixed;inset:0;pointer-events:none;z-index:2;overflow:hidden;display:none}
+[data-theme=dark] #flies{display:block}
+.ff{position:absolute;width:6px;height:6px;border-radius:50%;background:#fff6a8;box-shadow:0 0 6px 2px #ffe66d,0 0 16px 6px #ffd84d88;animation:ffd var(--t) ease-in-out infinite alternate,ffb var(--b) ease-in-out infinite;will-change:transform,opacity}
+@keyframes ffd{from{transform:translate(0,0)}33%{transform:translate(var(--dx1),var(--dy1))}66%{transform:translate(var(--dx2),var(--dy2))}to{transform:translate(var(--dx3),var(--dy3))}}
+@keyframes ffb{0%,100%{opacity:.12}45%,60%{opacity:1}}
+@media(prefers-reduced-motion:reduce){#flies{display:none!important}}

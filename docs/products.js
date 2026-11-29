@@ -60,7 +60,7 @@ const PRODUCTS = {
       "disc_price": 279,
       "qty": 7,
       "sold": 41,
-      "image_thumbnail": "./img/items/10002.png",
+      "image_thumbnail": "img/items/10002.png",
       "images_album": []
     },
     {

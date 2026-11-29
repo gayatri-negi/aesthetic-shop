@@ -44,7 +44,7 @@ const PRODUCTS = {
       "disc_price": 199,
       "qty": 14,
       "sold": 62,
-      "image_thumbnail": "./img/items/10001.png",
+      "image_thumbnail": "./img/products/10001.png",
       "images_album": []
     },
     {
@@ -60,7 +60,7 @@ const PRODUCTS = {
       "disc_price": 279,
       "qty": 7,
       "sold": 41,
-      "image_thumbnail": "img/items/10002.png",
+      "image_thumbnail": "./img/products/10002.png",
       "images_album": []
     },
     {
@@ -76,7 +76,7 @@ const PRODUCTS = {
       "disc_price": 129,
       "qty": 3,
       "sold": 88,
-      "image_thumbnail": "./img/items/10003.png",
+      "image_thumbnail": "./img/products/10003.png",
       "images_album": []
     },
     {
@@ -92,7 +92,7 @@ const PRODUCTS = {
       "disc_price": 649,
       "qty": 9,
       "sold": 23,
-      "image_thumbnail": "./img/items/10004.png",
+      "image_thumbnail": "./img/products/10004.png",
       "images_album": []
     },
     {
@@ -108,7 +108,7 @@ const PRODUCTS = {
       "disc_price": 349,
       "qty": 18,
       "sold": 57,
-      "image_thumbnail": "./img/items/10005.png",
+      "image_thumbnail": "./img/products/10005.png",
       "images_album": []
     },
     {
@@ -124,7 +124,7 @@ const PRODUCTS = {
       "disc_price": 1099,
       "qty": 2,
       "sold": 11,
-      "image_thumbnail": "./img/items/10006.png",
+      "image_thumbnail": "./img/products/10006.png",
       "images_album": []
     },
     {
@@ -140,7 +140,7 @@ const PRODUCTS = {
       "disc_price": 119,
       "qty": 35,
       "sold": 104,
-      "image_thumbnail": "./img/items/10007.png",
+      "image_thumbnail": "./img/products/10007.png",
       "images_album": []
     }
   ]

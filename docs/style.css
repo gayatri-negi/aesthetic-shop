@@ -197,5 +197,5 @@ footer{padding-top:60px}.thead .dd{width:88px}}
 [data-theme=dark] #flies{display:block}
 .ff{position:absolute;width:6px;height:6px;border-radius:50%;background:#fff6a8;box-shadow:0 0 6px 2px #ffe66d,0 0 16px 6px #ffd84d88;animation:ffd var(--t) ease-in-out infinite alternate,ffb var(--b) ease-in-out infinite;will-change:transform,opacity}
 @keyframes ffd{from{transform:translate(0,0)}33%{transform:translate(var(--dx1),var(--dy1))}66%{transform:translate(var(--dx2),var(--dy2))}to{transform:translate(var(--dx3),var(--dy3))}}
-@keyframes ffb{0%,100%{opacity:.12}45%,60%{opacity:1}}
+@keyframes ffb{0%,100%{opacity:.08}12%{opacity:1}30%{opacity:.08}}
 @media(prefers-reduced-motion:reduce){#flies{display:none!important}}

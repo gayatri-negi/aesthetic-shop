@@ -119,18 +119,26 @@ function setTheme(t,save){root.dataset.theme=t;const b=$('#theme');b.setAttribut
 setTheme(root.dataset.theme||(mq.matches?'dark':'light'));
 $('#theme').onclick=()=>setTheme(root.dataset.theme=='dark'?'light':'dark',true);
 mq.addEventListener&&mq.addEventListener('change',e=>{if(!store.get('as_theme',null))setTheme(e.matches?'dark':'light')});
-/* load products.json, then build the shelf */
-async function load(){
+/* PRODUCTS comes from data/products.js (loaded before this script), then build the shelf */
+function load(){
+  if(typeof PRODUCTS==='undefined'){
+    $('#grid').innerHTML='<p class="hand">Oh no, the shelf couldn’t load ♡ Please check that <b>data/products.js</b> is included before this script.</p>';
+    return;
+  }
   try{
-    const r=await fetch('./data/products.json');if(!r.ok)throw 0;const D=await r.json();
+    const D=PRODUCTS;
     Object.assign(CFG,D.shop||{});CATS=D.categories||[];
     ITEMS=D.items.map(x=>{const p=x.disc_price&&x.disc_price<x.price?x.disc_price:x.price;
       return{id:String(x.sku),sku:x.sku,n:x.name,c:x.category,tag:x.tag,sh:x.shape,t:x.tint,m:x.material,d:x.desc,mrp:x.price,p,off:p<x.price?Math.round((x.price-p)/x.price*100):0,a:x.qty,s:x.sold,img:x.image_thumbnail||'',album:x.images_album||[]}});
-  }catch(e){$('#grid').innerHTML='<p class="hand">Oh no, the shelf couldn’t load ♡ If you opened index.html straight from a folder, please serve the folder (for example with <b>python3 -m http.server</b>) or upload it to your host.</p>';return}
+  }catch(e){
+    $('#grid').innerHTML='<p class="hand">Oh no, the shelf couldn’t load ♡ The product data looks malformed.</p>';
+    return;
+  }
   Object.keys(cart).forEach(k=>{if(!ITEMS.some(i=>i.id==k))delete cart[k]});
   $('#chips').innerHTML=CATS.map((c,i)=>`<button data-f="${c.id}" aria-pressed="${i==0}">${c.label}</button>`).join('');
   filter=CATS[0]?CATS[0].id:'all';$('#ncount').textContent=ITEMS.length;shop();drawer();
 }
+
 load();
 
 /* fireflies (only shown in dark mode) */
